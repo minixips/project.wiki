@@ -4,11 +4,11 @@
 
 
 ## Навигация по вики
-*   **[Генерация идей](https://github.com/minixips/project-2/wiki/Генерация-идей)** - описание трех идей проекта.
-*   **[Оценка идей](https://github.com/minixips/project-2/wiki/Оценка-идей)** - таблицы оценок и обоснование выбора.
+*   **[Генерация идей](https://github.com/minixips/project/wiki/Генерация-идей)** - описание трех идей проекта.
+*   **[Оценка идей](https://github.com/minixips/project/wiki/Оценка-идей)** - таблицы оценок и обоснование выбора.
 
 ---
-*Ссылка на репозиторий: https://github.com/minixips/project-2*
+*Ссылка на репозиторий: https://github.com/minixips/project*
 
 ## Состав экспертной группы
 
